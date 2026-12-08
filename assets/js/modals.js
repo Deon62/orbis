@@ -1245,7 +1245,7 @@
         '<div class="input-wrap"><span class="input-prefix">$</span>' +
           '<input class="input" id="mAmt" type="number" value="' + value + '" min="' + min + '" step="any" inputmode="decimal"></div>' +
         '<p class="hint" id="mMin" style="margin-top:6px">Minimum ' + money(min) + '</p>' +
-        '<div class="stake-row">' + [min, 20, 100, 250].map(function (v) {
+        '<div class="stake-row">' + [min, 15, 30, 50].map(function (v) {
           return '<button class="chip" data-amt="' + v + '">' + v + '</button>';
         }).join('') + '</div>' +
       '</div>';
