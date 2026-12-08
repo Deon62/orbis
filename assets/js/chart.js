@@ -60,7 +60,7 @@
     this.zoomK = 1;                        /* the user's zoom, relative to what fits the width */
     this.minView = 24;
     this.vol = opts.vol || 0.0018;
-    this.data = generate(this.count, opts.start || 1.0842, this.vol, opts.seed || 7);
+    this.data = generate(this.count, opts.start || 1.0865, this.vol, opts.seed || 7);
     this.onZoom = opts.onZoom || function () {};
     this.padR = opts.padR === undefined ? 58 : opts.padR;
     this.padB = opts.padB === undefined ? 22 : opts.padB;
