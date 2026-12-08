@@ -28,7 +28,7 @@
     { sym:'AUD/JPY', name:'Aussie / Yen',      cat:'forex',       icon:{pair:['au','jp']}, price:'105.420', chg:-0.17, payout:84, vol:0.17,   base:105.42, dp:3 },
     { sym:'EUR/CHF', name:'Euro / Franc',      cat:'forex',       icon:{pair:['eu','ch']}, price:'0.92730', chg: 0.05, payout:84, vol:0.00076, base:0.9273, dp:5 },
     { sym:'USD/ZAR', name:'US Dollar / Rand',  cat:'forex',       icon:{pair:['us','za']}, price:'17.4000', chg: 0.64, payout:80, vol:0.057,   base:17.4, dp:4 },
-    { sym:'USD/KES', name:'US Dollar / Shilling', cat:'forex',    icon:{pair:['us','ke']}, price:'129.400', chg:-0.08, payout:79, vol:0.24,   base:129.4, dp:3 },
+    { sym:'USD/KES', name:'US Dollar / Shilling', cat:'forex',    icon:{pair:['us','ke']}, price:'130.010', chg:-0.08, payout:79, vol:0.24,   base:130.01, dp:3 },
     { sym:'USD/MXN', name:'US Dollar / Peso',  cat:'forex',       icon:{pair:['us','mx']}, price:'19.8000', chg: 0.29, payout:80, vol:0.059,   base:19.8, dp:4 },
     { sym:'BTC/USD', name:'Bitcoin',           cat:'crypto',      icon:{img:coin('bitcoin','F7931A')},  price:'47,240.00', chg: 1.92, payout:84, vol:84, base:47240, dp:2 },
     { sym:'ETH/USD', name:'Ethereum',          cat:'crypto',      icon:{img:coin('ethereum','627EEA')}, price:'1,445.20',  chg:-1.07, payout:83, vol:3.8,   base:1445.2, dp:2 },

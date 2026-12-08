@@ -32,7 +32,7 @@
 
   /* M-Pesa moves shillings, so every M-Pesa amount is shown in KSh too.
      The fallback is indicative; /rates replaces it once the API is set. */
-  var USD_KES = 129.5;
+  var USD_KES = 130.01;
   if (global.OrbisAPI) {
     global.OrbisAPI.get('/rates').then(function (r) {
       if (!r) return;
